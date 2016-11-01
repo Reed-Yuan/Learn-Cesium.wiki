@@ -11,7 +11,7 @@ Go to: https://nodejs.org/en/download/, download the installation file and run.
 
 **Step 2. Updating npm**
 
-npm install npm@latest -g
+`npm install npm@latest -g`
 
 **Step 3. Download Cesium**
 
@@ -19,11 +19,11 @@ Download Cesium and extract to a directory from: https://cesiumjs.org/downloads.
 
 **Step 4. Install Cesium dependencies**
 
-Navigate to Cesium root directory and run: npm install
+Navigate to Cesium root directory and run: `npm install`
 
 **Step 5. Smoke test the environment**
 
-Executing the command: node server.js
+Executing the command: `node server.js`
 
 
 
